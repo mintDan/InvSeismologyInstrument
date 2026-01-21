@@ -66,7 +66,7 @@ if __name__ == "__main__":
 
     fig,ax = plt.subplots()
     plt.plot(t,mtrue)
-    plt.title("mtrue")
+    plt.title("m$_{true}$(t)")
     plt.xlabel("t")
     plt.savefig("mtrue.png")
     plt.show()
@@ -357,7 +357,7 @@ if __name__ == "__main__":
     plt.scatter(nvals,CondVals)
     plt.xlabel("n discretizations")
     plt.ylabel("Conditioning number c(G")
-    plt.title("Conditioning number c(G) based on changing number of discrete intervals n")
+    plt.title("Conditioning number c(G) based on number of discrete intervals n")
     plt.savefig("ConditioningNumbers.png")
     plt.show()
     print(cG1)
